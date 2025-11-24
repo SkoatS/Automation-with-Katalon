@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Create an Appointment</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f536253e-6cdf-494e-b0ad-5298bce3f10a</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>bc8b83dc-ceb9-4218-88a3-be28d9e62925</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>bc8b83dc-ceb9-4218-88a3-be28d9e62925</id>
+      <masked>false</masked>
+      <name>var_username</name>
+   </variable>
+</TestCaseEntity>
